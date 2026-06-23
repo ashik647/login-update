@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(photo04.jpg);
+    background-size: cover;
+   
+}
+.as{
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+   align-items: center;
+    width:350px;
+    height:350px;
+    border: 2px solid black;
+     margin:5px;
+    padding:2px;
+background-image: url(photo03.jpg);
+background-size: cover;
+border-radius: 15px;
+
+}
+input{
+    margin:4px;
+    padding:3px;
+    border-radius: 6px;
+    width:220px;
+    height:30px ;
+
+}
+button{
+    background-color: green;
+    color:ghostwhite;
+    width:150px;
+    margin:5px;
+    border: 1px solid green;
+    border-radius: 10px;
+    height: 22px;
+}
+p{
+   margin:3px;
+    font-size: 25px;
+}
